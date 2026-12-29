@@ -1,0 +1,6 @@
+# Python 3.10 or later; the scans of December 2026 (Zarr v3, *.vcd3d.zarr) need 3.12. Tested with Python 3.14, torch 2.14.1 (CUDA 13.0), numpy 2.5.5, numcodecs 0.17.1, vc-delta3d 0.3.2
+torch>=2.6
+numpy>=1.26
+numcodecs>=0.15.1 ; python_version >= "3.11"
+numcodecs>=0.13.1 ; python_version < "3.11"
+vc-delta3d>=0.3.2 ; python_version >= "3.12"  # only for the Zarr v3 scans of December 2026

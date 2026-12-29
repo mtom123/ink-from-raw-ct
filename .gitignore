@@ -1,0 +1,9 @@
+__pycache__/
+out*/
+env/
+weights/
+*.pt
+*.pth
+*.safetensors
+*.zarr/
+*.cubes/
